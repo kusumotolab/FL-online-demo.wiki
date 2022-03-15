@@ -65,5 +65,5 @@ git clone https://github.com/kusumotolab/FL-online-demo.git
 cd FL-online-demo/
 docker compose -f ./compose.yml up --build
 ```
-https://github.com/kusumotolab/FL-online-demo/blob/main/frontend/.env.production
-にホスト名 or IPを追記する．
+~~https://github.com/kusumotolab/FL-online-demo/blob/main/frontend/.env.production
+にホスト名 or IPを追記する．~~ （[`62f09ca`](https://github.com/kusumotolab/FL-online-demo/commit/62f09cadf3cd20bae8ec855df74b5e547b73eae7)で不要になった）
